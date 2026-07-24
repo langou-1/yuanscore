@@ -1,0 +1,47 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Node
+node_modules/
+dist/
+
+# Spring Boot
+*.jar
+!*.jar.original
+
+# H2 database
+data/
+*.db
+*.mv.db
+
+# Uploaded files
+uploads/
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Claude
+.claude/
+HANDOFF.md
+
+# Music scores (sensitive)
+琴/
